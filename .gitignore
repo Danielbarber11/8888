@@ -1,0 +1,14 @@
+# Session files
+*.session
+*.session-journal
+
+# Environment variables
+.env
+
+# IDE specific files
+.idea/
+.vscode/
+
+# Python cache
+__pycache__/
+*.pyc
